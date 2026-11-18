@@ -121,3 +121,5 @@ go to **Settings → Pages → Build and deployment → Source** and select **Gi
 ## Screenshots
 
 _Coming soon — home, a lecture page, and the skill tree._
+
+Part of [Techmore](https://techmore.github.io/pages/repos/).
