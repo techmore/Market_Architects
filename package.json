@@ -18,7 +18,7 @@
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
     "@tailwindcss/vite": "^4.0.0",
-    "astro": "^7.4.1",
+    "astro": "^7.4.7",
     "tailwindcss": "^4.0.0"
   },
   "devDependencies": {
@@ -28,5 +28,11 @@
   },
   "engines": {
     "node": ">=22.12"
+  },
+  "overrides": {
+    "svgo": {
+      "css-select": "^7.0.0",
+      "css-what": "^8.1.0"
+    }
   }
 }
